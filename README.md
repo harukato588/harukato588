@@ -5,14 +5,11 @@
       <p>
         Hello 👋 I'm <b>Iqbal</b> or you can call me <b>Haru</b>, an Informatics student from Yogyakarta. 
         I have a huge interest in <b>Cyber Security</b>, specifically in bug hunting and Malware Developer Enthusiast.
-        I also love everything related to Open Source, especially <b>Arch Linux</b>
       </p>
       <p>Nice to meet you!</p>
       <ul>
         <li>🔭 I’m currently working on some project</li>
         <li>💻 Hacking and Linux enthusiast</li>
-        <li>📫 How to reach me: just mail to my GitHub</li>
-        <li>⚡ Fun fact: I prefer manual testing over automated tools</li>
       </ul>
     </td>
     <td valign="top" width="40%">
