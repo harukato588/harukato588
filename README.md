@@ -13,7 +13,7 @@
       </ul>
     </td>
     <td valign="top" width="40%">
-      <img src="https://camo.githubusercontent.com/28a774f51b3cb9e0bdbaac9f43e1e74cd4faa373b71d8bd06cce21a81875fc6d/68747470733a2f2f6d656469612e74656e6f722e636f6d2f4867346a5544377172594d41414141432f6861636b2d7468652d706c616e65742d6861636b65722d6361742e676966" align="right" alt="Coding GIF" />
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGYwY2xmZDUwNTZ1bWtyNzJ2d2wwamJnMmQ1Y2pyaXc2eXE4dXZ6MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/P8ef3Dkynk0xLx1h1T/giphy.gif" align="right" alt="Coding GIF" />
     </td>
   </tr>
 </table>
