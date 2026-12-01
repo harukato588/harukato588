@@ -54,7 +54,7 @@ Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=python,js,php,laravel,bash,c,cpp&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=python,js,php,laravel&theme=dark" alt="languages" />
 
 **OS & Tools**
 
