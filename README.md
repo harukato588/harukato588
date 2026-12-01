@@ -58,7 +58,7 @@ Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly
 
 **OS & Tools**
 
-<img src="https://skillicons.dev/icons?i=arch,kali,github,vscode,vim&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=windows,arch,kali,github,vscode,vim&theme=dark" alt="tools" />
 
 </div>
 
