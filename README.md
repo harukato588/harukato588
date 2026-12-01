@@ -31,7 +31,7 @@ Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly
 - 🔭 Currently working on **hacking labs** and **security automation tools**
 - 🎯 Hunting bugs and solving **CTF challenges** in my spare time
 - 🧬 Studying **reverse engineering** and **malware internals**, for research and defense
-- 🐧 Daily driver: **Arch Linux** (and Kali when it's time to work)
+- 🐧 Daily driver: **WIndows** (and Kali when it's time to work)
 - 🌱 Always learning, always breaking things (in my own lab, of course)
 
 ---
