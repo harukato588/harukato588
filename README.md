@@ -42,7 +42,7 @@ Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly
 
 | 🛡️ Penetration Testing | 🚩 CTF | 🧬 Reverse Engineering | ☠️ Malware Development |
 |:---:|:---:|:---:|:---:|
-| Web & network pentest, vulnerability assessment | Web, Crypto, Pwn, Forensics, Reversing | Static & dynamic analysis, binary internals | Understanding how malware works to build better defenses |
+| Web & network pentest, vulnerability assessment | Web, Crypto, Pwn,Reversing | Static & dynamic analysis, binary internals | Understanding how malware works to build better defenses |
 
 </div>
 
