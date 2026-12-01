@@ -79,10 +79,10 @@ Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly
 
 <div align="center">
 
-<a href="https://github.com/harukato588/Warung_Pak_Budi-">
+<a href="https://github.com/harukato588/Warung_Pak-Budi-.git">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=harukato588&repo=Warung_Pak_Budi-&theme=dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=58a6ff" alt="Warung Pak Budi" />
 </a>
-<a href="https://github.com/harukato588/Automation_Vulnerability-scanning-">
+<a href="https://github.com/harukato588/Automation_Vulnerability-scanning-.git">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=harukato588&repo=Automation_Vulnerability-scanning-&theme=dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=58a6ff" alt="Automation Vulnerability Scanning" />
 </a>
 
