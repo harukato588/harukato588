@@ -26,7 +26,7 @@ Name        : Iqbal (Haru_Kato)
 Status      : Informatics Student
 Location    : Yogyakarta, Indonesia 🇮🇩
 Focus       : Penetration Testing | CTF | Reverse Engineering | Malware Development
-Goal        : Become a skilled Red Teamer & Security Researcher
+Goal        : Become a skilled Red Teamer & Security Research
 Motto       : "Hack it. Break it. Understand it. Legally. Ethically. Responsibly."
 ```
 
